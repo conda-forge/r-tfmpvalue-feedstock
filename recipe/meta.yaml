@@ -3,7 +3,7 @@
 
 package:
   name: r-tfmpvalue
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8f870a7088830c62b425275360fd0ee0c36daeaa466e5664e7f18a812549ce87
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
